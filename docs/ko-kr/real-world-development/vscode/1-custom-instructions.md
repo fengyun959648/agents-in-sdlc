@@ -115,7 +115,7 @@ Tailspin Toys에는 개발 관행에 관한 표준과 요구 사항이 있습니
 4. 다음 프롬프트를 입력합니다.
 
    ```plaintext
-   src/lib/publishers.ts에 이름과 ID를 포함한 모든 퍼블리셔 목록을 반환하는 데이터 접근 도우미를 만들거나 업데이트해 주세요. 파일에 변경 사항을 적용해 주세요.
+   Create or update src/lib/publishers.ts with a data-access helper that returns a list of all publishers with the name and id for each. Apply the file changes.
    ```
 
 5. Copilot이 프로젝트를 살펴보고 도우미 파일과 테스트 등을 업데이트합니다.
@@ -134,8 +134,8 @@ Tailspin Toys에는 개발 관행에 관한 표준과 요구 사항이 있습니
 3. 기존 표준 바로 아래에 다음 Markdown을 추가하여 파일 머리 주석과 TSDoc 문서 주석을 요청합니다.
 
    ```markdown
-   - 내보내는 모든 함수에는 목적, 매개 변수, 반환 값을 설명하는 TSDoc 주석을 작성합니다.
-   - 가져오기 구문이나 코드 앞에 파일의 목적을 설명하는 주석 블록을 추가합니다.
+   - Every exported function should have a TSDoc comment describing its purpose, parameters, and return value.
+   - Before imports or any code, add a comment block to the file that explains its purpose.
    ```
 
 4. `copilot-instructions.md`를 저장합니다.
@@ -150,7 +150,7 @@ Tailspin Toys에는 개발 관행에 관한 표준과 요구 사항이 있습니
 3. 이전과 **동일한 프롬프트**를 입력합니다.
 
    ```plaintext
-   src/lib/publishers.ts에 이름과 ID를 포함한 모든 퍼블리셔 목록을 반환하는 데이터 접근 도우미를 만들거나 업데이트해 주세요. 파일에 변경 사항을 적용해 주세요.
+   Create or update src/lib/publishers.ts with a data-access helper that returns a list of all publishers with the name and id for each. Apply the file changes.
    ```
 
 4. 제안된 파일 맨 위에 다음과 비슷한 주석 블록이 추가되었는지 확인합니다.
